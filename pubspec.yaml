@@ -1,0 +1,47 @@
+name: walletwizard
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  shared_preferences: ^2.1.0
+      
+
+  # UI y gráficos
+  fl_chart: ^0.63.0
+  percent_indicator: ^4.2.5
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.8
+
+  # Firebase (versiones compatibles y soportadas en web)
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.17.5
+
+  # Necesario para Firebase web
+  js: ^0.7.1
+  web: ^0.5.1
+
+  # Internacionalización
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/vector1.png
+    - assets/images/introduccion1.png
+    - assets/images/introduccion2.png
+    #- assets/images/wallet.png
